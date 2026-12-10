@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210">
+<defs><mask id="lit"><rect width="200" height="210" fill="#fff"/><circle cx="86" cy="86" r="50" fill="#000"/></mask><clipPath id="glass"><path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z"/></clipPath></defs>
+<path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z" fill="#FFF8E6"/>
+<g clip-path="url(#glass)"><rect class="lit" x="40" y="30" width="130" height="130" fill="#F6C343" mask="url(#lit)"/></g>
+<g fill="none" stroke="#161513" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z"/>
+<path d="M92 156V112M108 156V112"/>
+<path stroke-width="5" d="M84 110C84 100 92 100 92 108C92 116 100 116 100 108C100 100 108 100 108 108C108 116 116 116 116 106"/>
+<path d="M80 164H120M82 174H118M84 184H116"/>
+<path d="M90 192H110"/>
+</g>
+<g class="rays" stroke="#161513" stroke-width="6" stroke-linecap="round"><line x1="100.0" y1="18.0" x2="100.0" y2="4.0"/><line x1="47.7" y1="39.7" x2="37.8" y2="29.8"/><line x1="152.3" y1="39.7" x2="162.2" y2="29.8"/><line x1="26.0" y1="92.0" x2="12.0" y2="92.0"/><line x1="174.0" y1="92.0" x2="188.0" y2="92.0"/><line x1="39.4" y1="134.4" x2="27.9" y2="142.5"/><line x1="160.6" y1="134.4" x2="172.1" y2="142.5"/></g>
+</svg>
