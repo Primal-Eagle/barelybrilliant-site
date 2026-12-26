@@ -134,6 +134,24 @@
   .tw .reset{margin-top:14px;background:none;border:1px solid #4a3d2a;color:#9c8b66;border-radius:6px;padding:10px 14px;font:inherit;cursor:pointer;min-height:44px}
   @media (max-width:1024px){.game-top{grid-template-columns:1fr}.tw{grid-template-columns:1fr}#tw-panel{position:static}}
   @media (max-width:640px){.game .features{grid-template-columns:1fr}.game .wrap{gap:40px}}
+  .site-head.dark{background:rgba(18,13,10,.86);color:#eadcb6;border-bottom-color:#2e241a}
+  .site-head.dark .brand svg{filter:brightness(0) invert(.88) sepia(.3)}
+  .site-head.dark .btn-main{background:#eadcb6;color:#120d0a;border-color:#eadcb6}
+  .site-head.dark .menu-btn{color:#eadcb6;border-color:#eadcb6}
+  .dark-zone .phone-bar{background:rgba(18,13,10,.9);border-top-color:#2e241a}
+  .dark-zone .phone-bar .btn-main{background:#eadcb6;color:#120d0a;border-color:#eadcb6}
+  /* spark: the scroll moment from the bulb to the shard (pinned stage, one rAF loop) */
+  main > section.spark{position:relative;height:340svh;min-height:0;display:block;padding:0;background:var(--paper)}
+  .spark__pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center}
+  .spark__night{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#2b2119 0%,#120d0a 70%);opacity:0}
+  .spark__glow{position:absolute;left:50%;top:44%;width:120vmin;height:120vmin;margin:-60vmin 0 0 -60vmin;border-radius:50%;background:radial-gradient(circle,rgba(246,195,67,.55) 0%,rgba(246,195,67,.12) 35%,rgba(246,195,67,0) 65%);opacity:0;transform:scale(.4)}
+  .spark__bulb{position:absolute;left:50%;top:44%;width:min(46vmin,360px);height:auto;transform:translate(-50%,-50%);color:#161513;will-change:transform,opacity}
+  .spark__shard{position:absolute;left:50%;top:44%;width:min(30vmin,240px);height:auto;transform:translate(-50%,-50%) scale(.1);opacity:0;will-change:transform,opacity;filter:drop-shadow(0 0 24px rgba(181,126,230,.6))}
+  .spark__line{position:absolute;left:50%;bottom:11svh;width:min(88vw,760px);transform:translateX(-50%);text-align:center;font-family:var(--display);font-weight:500;font-size:clamp(24px,3.2vw,40px);line-height:1.2;opacity:0;margin:0;color:var(--ink)}
+  .spark__line[data-beat="2"]{color:#eadcb6;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-weight:400}
+  .spark__title{color:#f0e2bb}
+  .spark__title .eyebrow{font-family:Cinzel,Georgia,serif;color:#9c8b66;letter-spacing:.22em;font-size:14px}
+  .spark__title h2{font-family:Cinzel,Georgia,serif;font-weight:700;font-size:clamp(48px,8vw,112px);letter-spacing:.06em;margin:6px auto 0;max-width:none;color:#f0e2bb}
   /* studio */
   .studio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;width:100%}
   .define{border-left:4px solid var(--bulb);padding:6px 0 6px 28px}
@@ -168,7 +186,7 @@
     .game-top{gap:36px}
   }
   @media (max-width:820px){
-    .hero .wrap,.studio .wrap,.devlog .wrap,.game-top{grid-template-columns:1fr;gap:40px}
+    .hero .wrap,.studio .wrap,.devlog .wrap,.game-top{grid-template-columns:minmax(0,1fr);gap:40px}
         .hero-art{order:-1}
     .hero-art svg{width:min(220px,60%)}
     .nav a.link,.nav .btn{display:none}
@@ -241,6 +259,34 @@
         <svg viewBox="0 0 200 210" role="img" aria-label="Barely Brilliant Studios logo: a lightbulb lit on one side"><use href="#bulb"/></svg>
         <p class="wordmark" aria-hidden="true">BARELY BRILLIANT<small>• STUDIOS •</small></p>
       </div>
+    </div>
+  </section>
+
+  <section class="spark" id="spark" aria-labelledby="spark-h">
+    <div class="spark__pin">
+      <div class="spark__night" aria-hidden="true"></div>
+      <div class="spark__glow" aria-hidden="true"></div>
+      <svg class="spark__bulb" viewBox="0 0 200 210" aria-hidden="true">
+<defs><mask id="sp-litm"><rect width="200" height="210" fill="#fff"/><circle cx="86" cy="86" r="50" fill="#000"/></mask><clipPath id="sp-glass"><path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z"/></clipPath></defs>
+<path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z" class="sp-glassfill" fill="#FFF8E6"/>
+<g clip-path="url(#sp-glass)"><rect class="sp-full" x="40" y="30" width="130" height="130" fill="#F6C343" opacity="0"/><rect class="sp-lit" x="40" y="30" width="130" height="130" fill="#F6C343" mask="url(#sp-litm)"/></g>
+<g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 156C80 138 48 124 48 92A52 52 0 0 1 152 92C152 124 120 138 120 156Z"/>
+<path d="M92 156V112M108 156V112"/>
+<path stroke-width="5" d="M84 110C84 100 92 100 92 108C92 116 100 116 100 108C100 100 108 100 108 108C108 116 116 116 116 106"/>
+<path d="M80 164H120M82 174H118M84 184H116"/>
+<path d="M90 192H110"/>
+</g>
+<g class="rays" stroke="currentColor" stroke-width="6" stroke-linecap="round"><line x1="100.0" y1="18.0" x2="100.0" y2="4.0"/><line x1="47.7" y1="39.7" x2="37.8" y2="29.8"/><line x1="152.3" y1="39.7" x2="162.2" y2="29.8"/><line x1="26.0" y1="92.0" x2="12.0" y2="92.0"/><line x1="174.0" y1="92.0" x2="188.0" y2="92.0"/><line x1="39.4" y1="134.4" x2="27.9" y2="142.5"/><line x1="160.6" y1="134.4" x2="172.1" y2="142.5"/></g>
+</svg>
+      <svg class="spark__shard" viewBox="-60 -80 120 160" aria-hidden="true">
+        <path d="M0,-58 L34,-22 L26,40 L-8,60 L-38,20 L-30,-30 Z" fill="#3a2350" stroke="#c99cff" stroke-width="2"/>
+        <path d="M0,-58 L4,-6 L26,40 M4,-6 L-38,20 M4,-6 L-30,-30 M4,-6 L34,-22 M4,-6 L-8,60" stroke="#c99cff" stroke-width="1.2" opacity=".7" fill="none"/>
+        <path d="M0,-58 L34,-22 L4,-6 Z" fill="#b57ee6" opacity=".55"/><path d="M-30,-30 L0,-58 L4,-6 Z" fill="#e2c8ff" opacity=".35"/>
+      </svg>
+      <p class="spark__line" data-beat="1">Every game we make starts as a barely brilliant idea.</p>
+      <p class="spark__line" data-beat="2">This one fell out of the sky as a meteor shard.</p>
+      <div class="spark__line spark__title" data-beat="3"><p class="eyebrow">Our first game</p><h2 id="spark-h">Fallmates</h2></div>
     </div>
   </section>
 
@@ -430,6 +476,65 @@ svg.addEventListener("mouseover",e=>{const g=e.target.closest(".node");if(g&&mat
 svg.addEventListener("keydown",e=>{const g=e.target.closest(".node");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(g.dataset.t)}});
 panel.addEventListener("click",e=>{if(e.target.closest("#tw-reset")){sel=null;draw();return}const c=e.target.closest(".chip");if(c){sel=c.dataset.t;draw()}});
 draw();
+}
+</script>
+<script>
+{
+// spark beats, as windows of the stage's scroll progress p (0 at pin, 1 at unpin):
+// 0.00–0.22  the bulb lights: crescent, then the whole glass, warm glow grows   · line 1 in 0.04–0.14, out 0.26–0.34
+// 0.27–0.43  night falls: paper to dark, outline ink to cream, light yellow to purple
+// 0.44–0.74  a shard rises out of the bulb and grows; the bulb shrinks away        · line 2 in 0.40–0.48, out 0.62–0.70
+// 0.74–1.00  the shard settles; the title arrives                                    · title in 0.76–0.88
+const st=document.getElementById('spark');
+if(st){
+const q=s=>st.querySelector(s);
+const night=q('.spark__night'), glow=q('.spark__glow'), bulb=q('.spark__bulb'), shard=q('.spark__shard');
+const full=q('.sp-full'), lit=q('.sp-lit'), glassf=q('.sp-glassfill');
+const L1=q('[data-beat="1"]'), L2=q('[data-beat="2"]'), L3=q('[data-beat="3"]');
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), range=(v,a,b)=>clamp((v-a)/(b-a));
+const ease=t=>1-(1-t)**3, smooth=t=>t*t*(3-2*t), mix=(a,b,t)=>a+(b-a)*t;
+const mixc=(c1,c2,t)=>'rgb('+c1.map((v,i)=>Math.round(mix(v,c2[i],t))).join(',')+')';
+const YEL=[246,195,67], PUR=[181,126,230], INK=[22,21,19], CREAM=[234,220,182], GL=[255,248,230], GLD=[58,35,80];
+let last=-1;
+function frame(){
+  const r=st.getBoundingClientRect(), vh=innerHeight;
+  if(r.bottom>0 && r.top<vh){
+    const p=clamp(-r.top/Math.max(1,r.height-vh));
+    if(Math.abs(p-last)>0.00005){ last=p;
+      const on=ease(range(p,0,.12)), fill=smooth(range(p,.08,.22));
+      const dusk=smooth(range(p,.27,.43)), rise=ease(range(p,.44,.74)), away=smooth(range(p,.5,.72));
+      const col=mixc(YEL,PUR,dusk);
+      lit.setAttribute('fill',col); lit.style.opacity=on; full.setAttribute('fill',col); full.setAttribute('opacity',fill*.85);
+      glassf.setAttribute('fill',mixc(GL,GLD,dusk));
+      bulb.style.color=mixc(INK,CREAM,dusk);
+      bulb.style.opacity=1-away; bulb.style.transform=`translate(-50%,-50%) scale(${mix(1,.55,away)})`;
+      night.style.opacity=dusk;
+      glow.style.opacity=(on*.9)*(1-away*.4); glow.style.transform=`scale(${mix(.4,1,fill)+rise*.2})`;
+      glow.style.background=`radial-gradient(circle,${col.replace('rgb','rgba').replace(')',',.55)')} 0%,${col.replace('rgb','rgba').replace(')',',.12)')} 35%,rgba(0,0,0,0) 65%)`;
+      shard.style.opacity=rise; shard.style.transform=`translate(-50%,${-50-(1-rise)*10}%) scale(${mix(.1,1,rise)}) rotate(${(1-rise)*-25}deg)`;
+      L1.style.opacity=ease(range(p,.04,.14))*(1-range(p,.26,.34));
+      L2.style.opacity=ease(range(p,.40,.48))*(1-range(p,.62,.70));
+      L3.style.opacity=ease(range(p,.76,.88));
+      L3.style.transform=`translate(-50%,${(1-ease(range(p,.76,.9)))*16}px)`;
+    }
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+const head=document.getElementById('head'), game=document.getElementById('fallmates');
+let darkNow=null;
+function tone(){
+  const y=72, g=game.getBoundingClientRect(), r=st.getBoundingClientRect(), vh=innerHeight;
+  const p=clamp(-r.top/Math.max(1,r.height-vh));
+  const inSpark=r.top<y && r.bottom>y && smooth(range(p,.27,.43))>.5;
+  const inGame=g.top<y && g.bottom>y;
+  const d=inSpark||inGame;
+  if(d!==darkNow){darkNow=d; head.classList.toggle('dark',d); document.body.classList.toggle('dark-zone',d);}
+  requestAnimationFrame(tone);
+}
+requestAnimationFrame(tone);
+}
 }
 </script>
 </body>
